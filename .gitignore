@@ -1,0 +1,14 @@
+# logs / output
+*.log
+*.csv
+
+# local overrides
+*.local.ps1
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
